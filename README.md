@@ -23,6 +23,10 @@ DSH 动漫皮肤管理器：一套浏览器端插件，提供 6 种皮肤，以�
 | 远坂凛 | ![远坂凛会话](docs/images/rin-session.jpg) | ![远坂凛新建](docs/images/rin-new.jpg) |
 | 阿尔托莉雅 | ![阿尔托莉雅会话](docs/images/artoria-session.jpg) | ![阿尔托莉雅新建](docs/images/artoria-new.jpg) |
 
+## 远坂凛专题
+
+远坂凛皮肤的最新设计、动态背景、浮动输入栏、智能展开与性能优化说明见 [docs/rin-skin.md](docs/rin-skin.md)。
+
 ## 功能
 
 - 6 套皮肤：经典 / 亚丝娜 / 明日香 / 加藤惠 / 远坂凛 / 阿尔托莉雅
