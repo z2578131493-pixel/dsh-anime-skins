@@ -1,6 +1,6 @@
 {
   "name": "dsh-anime-skins",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "DSH anime skin manager: 6 skins, custom message layout, floating menus and theme-adaptive UI overrides.",
   "type": "module",
   "main": "./lib/index.js",

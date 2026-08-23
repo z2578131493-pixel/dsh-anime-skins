@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-08-23
+
+### Added
+
+- 远坂凛动态视频背景（4K144 无缝循环 + Ken Burns 兜底 + 鼠标视差）
+- 远坂凛浮动输入栏：可拖动、可缩放、位置持久化
+- 任务/队列面板智能向上/向下展开，避免挤压输入框
+- 输入区随文字自动增高，超过最大高度后内部滚动
+- 视差降频到 60Hz，并支持 `prefers-reduced-motion`
+- 远坂凛皮肤专题文档：`docs/rin-skin.md`
+
+### Changed
+
+- 任务/队列面板展开逻辑改为 MutationObserver 同帧应用，消除先向下再向上的闪跳
+- 输入区布局从固定高度改为 auto-grow + max-height 滚动
+
 ## [1.0.0] - 2026-08-16
 
 ### Added
