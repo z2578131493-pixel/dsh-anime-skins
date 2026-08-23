@@ -1,7 +1,7 @@
 # dsh-anime-skins
 
 ![License](https://img.shields.io/badge/license-MIT-blue)
-![Version](https://img.shields.io/badge/version-1.0.0-brightgreen)
+![Version](https://img.shields.io/badge/version-1.1.0-brightgreen)
 ![DSH](https://img.shields.io/badge/DSH-plugin-8A2BE2)
 ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
@@ -39,6 +39,7 @@ DSH 动漫皮肤管理器：一套浏览器端插件，提供 6 种皮肤，以�
 ## 功能
 
 - 6 套皮肤：经典 / 亚丝娜 / 明日香 / 加藤惠 / 远坂凛 / 阿尔托莉雅
+- 远坂凛：动态视频背景（插件内置 1080p60 无缝循环）、浮动可拖动/缩放输入栏、任务/队列智能展开
 - 浮动 `☰` 菜单：会话列表（按工作区分组）、皮肤切换、打开原生设置
 - 会话列表支持工作区展开/折叠，会话行右侧 `⋯` 菜单（打开/重命名/归档）
   - 删除操作不包含在本插件内，由 DSH 核心或其它插件提供
@@ -51,9 +52,8 @@ DSH 动漫皮肤管理器：一套浏览器端插件，提供 6 种皮肤，以�
 
 - DSH Web UI（桌面版内置浏览器或独立 Web UI 均可，本插件是浏览器端插件）
 - 浏览器端客户端运行时：`@deepseek-ai/dsh-client-runtime`
-- 实测环境版本：`@deepseek-ai/dsh-client-runtime >= 0.1.0-rc.6`
-  - 对应 DSH 构建：DeepSeek Harness Desktop 内置 `0.1.0-rc.6` 客户端核心包
-  - `dsh.plugin.json` 中 `engines.dsh` 已设为 `>=0.1.0-rc.6`
+- 当前实测环境：DSH Desktop `0.1.1-rc.1` / `@deepseek-ai/dsh-client-runtime >= 0.1.1-rc.1`
+  - 最低要求：`@deepseek-ai/dsh-client-runtime >= 0.1.0-rc.6`（`dsh.plugin.json` 中 `engines.dsh` 已设为 `>=0.1.0-rc.6`）
 
 ## 安装
 
@@ -115,10 +115,12 @@ dsh plugin --profile web remove dsh-anime-skins
 dsh-anime-skins/
 ├─ lib/
 │  ├─ client.js        # 浏览器侧皮肤逻辑
-│  ├─ index.js         # host 侧空插件入口
+│  ├─ index.js         # host 侧入口（注册内置背景视频路由）
 │  └─ index.d.ts       # 类型声明
 ├─ docs/
 │  └─ images/          # 皮肤预览图
+├─ videos/
+│  └─ rin-bg.mp4       # 远坂凛内置背景视频（1080p60 无缝循环）
 ├─ .github/
 │  ├─ workflows/       # CI 自动检查
 │  └─ ISSUE_TEMPLATE/  # Issue 模板
@@ -139,7 +141,7 @@ dsh-anime-skins/
 npm run check    # node --check lib/index.js 与 lib/client.js
 ```
 
-- `lib/index.js`：host 侧空插件入口
+- `lib/index.js`：host 侧入口（注册 `/api/dsh-anime-skins/rin-bg.mp4` 视频路由）
 - `lib/client.js`：浏览器侧皮肤逻辑
 - `dsh.plugin.json`：marketplace/hub 描述信息
 - `package.json`：不声明 `dsh.bundle`，保持 plain cordis 安装通道
