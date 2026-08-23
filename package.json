@@ -13,6 +13,7 @@
   "files": [
     "lib",
     "docs",
+    "videos",
     "index.js",
     "cordis.patch.yml",
     "dsh.plugin.json",

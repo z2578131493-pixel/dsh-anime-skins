@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- 远坂凛动态视频背景（4K144 无缝循环 + Ken Burns 兜底 + 鼠标视差）
+- 远坂凛动态视频背景（1080p60 无缝循环随插件内置，经 `webServer` 路由提供 + Ken Burns 兜底 + 鼠标视差）
 - 远坂凛浮动输入栏：可拖动、可缩放、位置持久化
 - 任务/队列面板智能向上/向下展开，避免挤压输入框
 - 输入区随文字自动增高，超过最大高度后内部滚动
